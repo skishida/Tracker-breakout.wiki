@@ -34,6 +34,10 @@
 
 ![](img/img.png)
 
+## 寸法
+
+![](img/dimension.png)
+
 ## 注意
 
 * 非公式の開発用基板です．
