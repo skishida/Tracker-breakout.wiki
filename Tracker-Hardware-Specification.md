@@ -9,6 +9,7 @@
   * nRF82832(MAX) (Bluetooth)
     * 64 MHz Cortex-M4 with FPU
   * MPU6500 6DoF IMU
+  * ICE40HX8K FPGA
 
 * https://developer.vive.com/resources/knowledgebase/vive-tracker-developer-guidelines/
   * ポゴピンの電流出力は最大 20 mA
